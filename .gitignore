@@ -1,0 +1,13 @@
+# Altium backups, logs and previews
+History/
+__Previews/
+Project Logs for */
+Project Outputs for */
+*.SchDocPreview
+*.PcbDocPreview
+*.LOG
+Status Report.Txt
+
+# Windows
+Thumbs.db
+desktop.ini
